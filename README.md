@@ -1,3 +1,4 @@
+
 # Insurance-Cost-Analysis
  Medical Insurance Charges Dataset Analysis
 
@@ -37,7 +38,7 @@ sex ➝ is_female (1 if female, 0 if male)
 smoker ➝ is_smoker (1 if smoker, 0 if not)
 
 Regions were one-hot encoded (e.g., region_southeast)
-
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/740c1319-4beb-42b4-82cb-9abf7aa2331a" />
 
 
 3. BMI categories were created:
@@ -54,6 +55,7 @@ Obese
 
 age, is_female, bmi, children, is_smoker, charges, region dummies, and BMI categories.
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4a1b5e1d-1171-49ca-a53f-229afba785ab" />
 
 
 
@@ -66,6 +68,7 @@ Performed Pearson correlation between features and the target variable (charges)
 
 Key insight: is_smoker had the highest positive correlation with charges (≈ 0.78), indicating that smokers tend to incur much higher insurance costs.
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d049dfa4-ac5a-4620-aca3-3bca5b43da7d" />
 
 
 ---
